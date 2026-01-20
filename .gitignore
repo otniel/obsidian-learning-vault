@@ -1,0 +1,9 @@
+# Obsidian local-only files
+.obsidian/workspace*
+.obsidian/cache
+.trash/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
